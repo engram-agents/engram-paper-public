@@ -77,9 +77,13 @@ ev_0184	arxiv-2604.08224	https://arxiv.org/abs/2604.08224	Externalization in LLM
 ev_0821	arxiv-2604.09588	https://arxiv.org/abs/2604.09588	Menon 2026 — Persistent Identity in AI Agents: A Multi-Anchor Architecture (soul.py), arXiv 2604.09588
 ev_0818	arxiv-2604.16548	https://arxiv.org/abs/2604.16548	Lin et al. 2026 — A Survey on Long-Term Memory Security in LLM Agents (VMG), arXiv 2604.16548
 ev_0822	arxiv-2606.06240	https://arxiv.org/abs/2606.06240	Wang 2026 — TOKI: A Bitemporal Operator Algebra for Contradiction Resolution in LLM-Agent Persistent Memory, arXiv 2606.06240
+ev_0823	doyle1979tms	https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/NONMONOTONIC/doyle79.pdf	Doyle 1979 'A Truth Maintenance System' (Ginsberg ed. 1987 reprint, Readings in Nonmonotonic Reasoning) — image-degraded scan
+ev_0930	doyle1979tms	bibliography/reading-notes/doyle_1979_tms_first_hand_read_2026-07-02.md	Doyle 1979 'A Truth Maintenance System', first-hand read of the Ginsberg (ed.) 1987 reprint, anthology pp. 260-262
 ev_0143	ev_0143	https://aclanthology.org/2025.naacl-short.15/	LLM2: Let Large Language Models Harness System 2 Reasoning (NAACL 2025)
 ev_0325	ev_0325	https://openreview.net/pdf?id=OsPQ6zTQXV	ICLR 2026 Workshop on AI with Recursive Self-Improvement (and 2025-2026 RSI landscape via search summary)
 ev_0805	ev_0805	https://www.semanticscholar.org/paper/The-Generation-Effect:-Delineation-of-a-Phenomenon-Slamecka-Graf/bfda02b547504f0ccac817f9076674a7c2c0c91b	Slamecka & Graf (1978) — The Generation Effect: Delineation of a Phenomenon
+ev_0824	nozick1981	https://www.csun.edu/~tab2595/Nozick.pdf	Nozick, Philosophical Explanations (1981) — closest-continuer; primary scan degraded / book borrow-gated (read-attempted 2026-06-18)
+ev_0929	nozick1981	bibliography/reading-notes/nozick_philosophical_explanations_first_hand_read_2026-07-02.md	Nozick, Philosophical Explanations (1981), closest-continuer, first-hand read of pp. 32-35
 ev_0060	pdf-ev_0060	https://aclanthology.org/2025.coling-main.384.pdf	Optimize the Chunking Granularity for Retrieval-Augmented Generation (COLING 2025)
 ev_0172	pdf-ev_0172	https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/FullYear2025Results/FY25-BPLC-Results-RA.pdf	Barclays PLC 2025 Full Year Results Announcement
 ev_0290	pdf-ev_0290	https://pdf.stafforini.com/parfit-1984-reasons-persons.pdf	Reasons and Persons (Parfit 1984, Oxford)
@@ -95,8 +99,6 @@ ev_0803	pdf-ev_0803	http://psychnet.wustl.edu/memory/wp-content/uploads/2018/04/
 ev_0804	pdf-ev_0804	https://bjorklab.psych.ucla.edu/wp-content/uploads/sites/13/2016/07/Anderson_RBjork_EBjork_1994.pdf	Anderson, Bjork & Bjork (1994) — Remembering can cause forgetting: Retrieval dynamics in long-term memory
 ev_0819	pdf-ev_0819	https://files.givewell.org/files/labs/AI/Josang2013.pdf	Jøsang — Subjective Logic (draft, 18 Feb 2013), University of Oslo
 ev_0820	pdf-ev_0820	https://users.cs.northwestern.edu/~paritosh/papers/KIP/AndersonSchooler1991ReflectionsOfEnvironmentOnMemory.pdf	Anderson & Schooler 1991 — Reflections of the Environment in Memory (Psych Science)
-ev_0823	pdf-ev_0823	https://cse.buffalo.edu/~rapaport/Papers/Papers.by.Others/NONMONOTONIC/doyle79.pdf	Doyle 1979 'A Truth Maintenance System' (Ginsberg ed. 1987 reprint, Readings in Nonmonotonic Reasoning) — image-degraded scan
-ev_0824	pdf-ev_0824	https://www.csun.edu/~tab2595/Nozick.pdf	Nozick, Philosophical Explanations (1981) — closest-continuer; primary scan degraded / book borrow-gated (read-attempted 2026-06-18)
 ev_0200	sep-bell-theorem	https://plato.stanford.edu/entries/bell-theorem/	Bell's Theorem (Stanford Encyclopedia of Philosophy)
 ev_0196	sep-computability	https://plato.stanford.edu/entries/computability/	Computability and Complexity (Stanford Encyclopedia of Philosophy)
 ev_0203	sep-curry-paradox	https://plato.stanford.edu/entries/curry-paradox/	Curry's Paradox (Stanford Encyclopedia of Philosophy)
